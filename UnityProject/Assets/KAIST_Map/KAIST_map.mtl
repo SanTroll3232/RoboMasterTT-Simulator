@@ -1,0 +1,71 @@
+# OpenStreetMap contributors, ODbL 1.0
+newmtl Ground
+Kd 0.733333 0.749020 0.639216
+Ka 0.15 0.15 0.15
+Ks 0.04 0.04 0.04
+Ns 6.0
+illum 2
+
+newmtl Grass
+Kd 0.474510 0.639216 0.400000
+Ka 0.15 0.15 0.15
+Ks 0.04 0.04 0.04
+Ns 6.0
+illum 2
+
+newmtl Trees
+Kd 0.309804 0.494118 0.254902
+Ka 0.15 0.15 0.15
+Ks 0.04 0.04 0.04
+Ns 6.0
+illum 2
+
+newmtl Roads
+Kd 0.313725 0.333333 0.364706
+Ka 0.15 0.15 0.15
+Ks 0.04 0.04 0.04
+Ns 6.0
+illum 2
+
+newmtl Footpaths
+Kd 0.745098 0.705882 0.615686
+Ka 0.15 0.15 0.15
+Ks 0.04 0.04 0.04
+Ns 6.0
+illum 2
+
+newmtl Parking
+Kd 0.509804 0.541176 0.552941
+Ka 0.15 0.15 0.15
+Ks 0.04 0.04 0.04
+Ns 6.0
+illum 2
+
+newmtl Water
+Kd 0.247059 0.517647 0.674510
+Ka 0.15 0.15 0.15
+Ks 0.04 0.04 0.04
+Ns 6.0
+illum 2
+
+newmtl Sports
+Kd 0.588235 0.592157 0.450980
+Ka 0.15 0.15 0.15
+Ks 0.04 0.04 0.04
+Ns 6.0
+illum 2
+
+newmtl Buildings
+Kd 0.764706 0.803922 0.811765
+Ka 0.15 0.15 0.15
+Ks 0.04 0.04 0.04
+Ns 6.0
+illum 2
+
+newmtl Roofs
+Kd 0.443137 0.509804 0.549020
+Ka 0.15 0.15 0.15
+Ks 0.04 0.04 0.04
+Ns 6.0
+illum 2
+

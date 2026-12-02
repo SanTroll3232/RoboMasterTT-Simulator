@@ -1,0 +1,6 @@
+{
+  "front": {"width": 1280, "height": 720, "fps": 30, "horizontal_fov_deg": 82.6, "jpeg_quality": 75},
+  "external_bottom": {"width": 640, "height": 480, "fps": 30, "horizontal_fov_deg": 75.0, "jpeg_quality": 75,
+    "local_position_m": [0, -0.09, 0], "local_euler_deg": [90, 0, 0], "mass_kg": 0.0,
+    "note": "PLACEHOLDER until external physical camera is chosen"}
+}

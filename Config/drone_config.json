@@ -1,0 +1,10 @@
+{
+  "mass_kg": 0.09,
+  "max_rc_horizontal_mps": 1.0,
+  "max_rc_vertical_mps": 0.75,
+  "max_rc_yaw_degps": 100.0,
+  "velocity_response_per_sec": 5.0,
+  "hover_height_m": 1.2,
+  "default_sdk_move_speed_cmps": 50,
+  "notes": "Illustrative approximations, not calibrated RoboMaster TT dynamics."
+}

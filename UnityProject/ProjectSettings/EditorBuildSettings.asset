@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Main.unity
+    guid: 588479f5a1bb38d4ea94080a2e6fb379
+  - enabled: 0
+    path: Assets/Scenes/TestRoom.unity
+    guid: d69a160974bc164449df76d8a3caafd9
+  - enabled: 0
+    path: Assets/Scenes/ObstacleRoom.unity
+    guid: 1207187b68c7aaa4fb83331e95d37aa3
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0

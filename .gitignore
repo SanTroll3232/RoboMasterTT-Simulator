@@ -1,0 +1,15 @@
+# Unity
+UnityProject/Library/
+UnityProject/Temp/
+UnityProject/Logs/
+UnityProject/Obj/
+UnityProject/Build/
+UnityProject/Builds/
+UnityProject/UserSettings/
+*.csproj
+*.sln
+# Python
+Python/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
