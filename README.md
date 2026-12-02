@@ -1,5 +1,13 @@
 # RoboMaster TT Simulator (Unity 6.3 LTS + Python)
 
+## Windows 디지털 트윈 실행
+
+**[Start-DigitalTwin.bat](Start-DigitalTwin.bat)**을 열면 RoboMaster TT 데스크톱 앱이 데모 모드에서 시작합니다. 처음 설치하는 PC에서는 **[Setup-DigitalTwin.bat](Setup-DigitalTwin.bat)**을 먼저 실행하세요.
+
+앱에서 **Unity**를 선택하면 기존 3D 시뮬레이터와 연결됩니다. **실기 연결**에서는 TT의 상태와 하단 카메라 영상을 수신하고, 인쇄 지도 기준으로 비행 위치를 보여줍니다. 명령을 보내려면 앱의 비행 제어 버튼을 사용하세요. [실기 연결, 좌표계 및 테스트 안내](Documentation/DIGITAL_TWIN.md)
+
+## 기존 Unity 시뮬레이터
+
 이 프로젝트는 **RoboMaster TT / Tello Talent**를 위한 Unity 3D 시뮬레이터 + **DJITelloPy 호환 Python 드라이버**입니다.
 기존 사용자 Python 스크립트의 `from djitellopy import Tello`를 그대로 사용할 수 있게 설계했습니다.
 

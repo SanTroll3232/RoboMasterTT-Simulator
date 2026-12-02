@@ -1,0 +1,10 @@
+-r reference/server/requirements.txt
+-r reference/vision/requirements.txt
+Pillow>=10,<14
+uvicorn>=0.35,<1
+websockets>=15,<18
+djitellopy==2.5.0
+opencv-python==4.12.0.88
+shapely==2.1.1
+pyproj==3.7.1
+av==16.0.1
